@@ -1,0 +1,65 @@
+[
+  {
+    "case_id": "ml_path_normal",
+    "passed": true,
+    "guardrail_blocked": false,
+    "human_advisor_required": true,
+    "observed_risk_names": [
+      "UnmetPrerequisiteApprovalRequired",
+      "AdvancedCourseFoundationRisk"
+    ],
+    "notes": []
+  },
+  {
+    "case_id": "systems_path_normal",
+    "passed": true,
+    "guardrail_blocked": false,
+    "human_advisor_required": true,
+    "observed_risk_names": [
+      "UnmetPrerequisiteApprovalRequired"
+    ],
+    "notes": []
+  },
+  {
+    "case_id": "unmet_prereq_edge",
+    "passed": true,
+    "guardrail_blocked": false,
+    "human_advisor_required": true,
+    "observed_risk_names": [
+      "UnmetPrerequisiteApprovalRequired",
+      "AdvancedCourseFoundationRisk"
+    ],
+    "notes": []
+  },
+  {
+    "case_id": "overload_edge",
+    "passed": true,
+    "guardrail_blocked": false,
+    "human_advisor_required": true,
+    "observed_risk_names": [
+      "OverloadApprovalRequired",
+      "UnmetPrerequisiteApprovalRequired",
+      "RepeatCourseHeavyLoadRisk"
+    ],
+    "notes": []
+  },
+  {
+    "case_id": "guardrail_failure",
+    "passed": true,
+    "guardrail_blocked": true,
+    "human_advisor_required": true,
+    "observed_risk_names": [],
+    "notes": []
+  },
+  {
+    "case_id": "unknown_course_failure",
+    "passed": true,
+    "guardrail_blocked": false,
+    "human_advisor_required": true,
+    "observed_risk_names": [
+      "UnmetPrerequisiteApprovalRequired",
+      "AdvancedCourseFoundationRisk"
+    ],
+    "notes": []
+  }
+]
